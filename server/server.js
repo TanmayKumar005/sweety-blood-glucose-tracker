@@ -13,6 +13,8 @@ app.use("/api/auth", require("./routes/authRoutes"));
 
 app.use("/api/readings", require("./routes/readingRoutes"));
 
+app.use("/api/reports", require("./routes/reportRoutes"));
+
 app.get("/", (req, res) => {
   res.json({ message: "Sweety API is running!" });
 });
