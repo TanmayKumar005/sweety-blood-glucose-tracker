@@ -11,6 +11,8 @@ app.use(express.json());
 
 app.use("/api/auth", require("./routes/authRoutes"));
 
+app.use("/api/readings", require("./routes/readingRoutes"));
+
 app.get("/", (req, res) => {
   res.json({ message: "Sweety API is running!" });
 });
